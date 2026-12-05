@@ -36,6 +36,6 @@ td,th{{border:1px solid #ccc;padding:4px 8px;text-align:left}} th{{background:#e
 <h1>Sector classification: {" vs ".join(models)}</h1>
 <h2>Scores</h2>{table(["comparison", "n", "exact match", "precision", "recall"], [[(v, "") for v in r] for r in rows])}
 <h2>Per event</h2><p>Green = same sectors as the manual label, red = different.</p>
-{table(["event", *models], [[(r["title"], "")] + [(cell(r, m), mark(r, m)) for m in models] for r in results.values()])}"""
+{table(["event", *models], [[(r["title"], "")] + [(cell(r, m), mark(r, m)) for m in models] for r in results.values() if "manual" in r])}"""
 (HERE / "table.html").write_text(page, encoding="utf-8")
 print("open", HERE / "table.html")

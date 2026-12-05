@@ -1,5 +1,6 @@
 import json, re
 from concurrent.futures import ThreadPoolExecutor
+from threading import Lock
 from pathlib import Path
 
 from mcp.server.mcpserver import MCPServer
@@ -10,6 +11,7 @@ from vote import VOTERS, agreement, vote
 
 server = MCPServer("sector-classifier")
 HERE = Path(__file__).parent
+SAVING = Lock()
 
 
 @server.tool()
@@ -47,6 +49,18 @@ def threat_reasons(event, result, profile):  # why this event is a threat to the
     return reasons
 
 
+def save(events, results):
+    with SAVING:
+        path = HERE / "results.json"
+        saved = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        for e, r in zip(events, results):
+            old = saved.get(e["Event"].get("uuid"), {})
+            if e["Event"].get("uuid") and r["votes"] and not all(m in old for m in VOTERS):  
+                saved[e["Event"]["uuid"]] = old | {"title": r["title"], **{m: {"sectors": [{"sector": s}]} for m, s in r["votes"].items()},
+                                                   "vote": {"sectors": [{"sector": r["vote"]}], "votes": r["votes"], "agreement": r["agreement"]}}
+        path.write_text(json.dumps(saved, indent=2), encoding="utf-8")
+
+
 @server.tool()
 def check_events(events: list[dict], profile: dict | None = None) -> dict:
     """Classify a batch of MISP events and say which ones are a threat to the company profile
@@ -55,7 +69,8 @@ def check_events(events: list[dict], profile: dict | None = None) -> dict:
     saved = json.loads((HERE / "results.json").read_text(encoding="utf-8")) if (HERE / "results.json").exists() else {}
     with ThreadPoolExecutor(4) as ex:  # 4 events at the same time
         results = list(ex.map(lambda e: saved_or_classify(e, saved), events))
-    return {"events": [r | {"reasons": threat_reasons(e, r, profile)} for e, r in zip(events, results)]}
+    save(events, results)
+    return {"events": [r | {"date": e["Event"].get("date", ""), "reasons": threat_reasons(e, r, profile)} for e, r in zip(events, results)]}
 
 
 if __name__ == "__main__":
