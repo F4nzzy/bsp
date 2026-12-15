@@ -1,0 +1,344 @@
+{
+  "Event": {
+    "analysis": "2",
+    "date": "2019-03-25",
+    "extends_uuid": "",
+    "info": "OSINT -  Operation ShadowHammer",
+    "publish_timestamp": "1553684901",
+    "published": true,
+    "threat_level_id": "3",
+    "timestamp": "1553684879",
+    "uuid": "5c9a14a9-fdb0-4cc9-bd13-4cbf950d210f",
+    "Orgc": {
+      "name": "CIRCL",
+      "uuid": "55f6ea5e-2c60-40e5-964f-47a8950d210f"
+    },
+    "Tag": [
+      {
+        "colour": "#004646",
+        "local": false,
+        "name": "type:OSINT",
+        "relationship_type": ""
+      },
+      {
+        "colour": "#0071c3",
+        "local": false,
+        "name": "osint:lifetime=\"perpetual\"",
+        "relationship_type": ""
+      },
+      {
+        "colour": "#0087e8",
+        "local": false,
+        "name": "osint:certainty=\"50\"",
+        "relationship_type": ""
+      },
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:white",
+        "relationship_type": ""
+      },
+      {
+        "colour": "#00223b",
+        "local": false,
+        "name": "osint:source-type=\"blog-post\"",
+        "relationship_type": ""
+      },
+      {
+        "colour": "#0088cc",
+        "local": false,
+        "name": "misp-galaxy:threat-actor=\"Operation ShadowHammer\"",
+        "relationship_type": ""
+      }
+    ],
+    "Attribute": [
+      {
+        "category": "External analysis",
+        "comment": "",
+        "deleted": false,
+        "disable_correlation": false,
+        "timestamp": "1553608000",
+        "to_ids": false,
+        "type": "link",
+        "uuid": "5c9a14e7-fc60-4b49-ac81-44ae950d210f",
+        "value": "https://securelist.com/operation-shadowhammer/89992/",
+        "Tag": [
+          {
+            "colour": "#00223b",
+            "local": false,
+            "name": "osint:source-type=\"blog-post\"",
+            "relationship_type": ""
+          }
+        ]
+      },
+      {
+        "category": "External analysis",
+        "comment": "",
+        "deleted": false,
+        "disable_correlation": false,
+        "timestamp": "1553607999",
+        "to_ids": false,
+        "type": "text",
+        "uuid": "5c9a2d32-3adc-4bf9-9f82-4fee950d210f",
+        "value": "Earlier today, Motherboard published a story by Kim Zetter on Operation ShadowHammer, a newly discovered supply chain attack that leveraged ASUS Live Update software.\r\n\r\nWhile the investigation is still in progress and full results and technical paper will be published during SAS 2019 conference in Singapore, we would like to share some important details about the attack.\r\n\r\nIn January 2019, we discovered a sophisticated supply chain attack involving the ASUS Live Update Utility. The attack took place between June and November 2018 and according to our telemetry, it affected a large number of users.\r\n\r\nASUS Live Update is an utility that is pre-installed on most ASUS computers and is used to automatically update certain components such as BIOS, UEFI, drivers and applications. According to Gartner, ASUS is the world\u00e2\u20ac\u2122s 5th-largest PC vendor by 2017 unit sales. This makes it an extremely attractive target for APT groups that might want to take advantage of their userbase.\r\n\r\nBased on our statistics, over 57,000 Kaspersky users have downloaded and installed the backdoored version of ASUS Live Update at some point in time. We are not able to calculate the total count of affected users based only on our data; however, we estimate that the real scale of the problem is much bigger and is possibly affecting over a million users worldwide.\r\n\r\nThe goal of the attack was to surgically target an unknown pool of users, which were identified by their network adapters\u00e2\u20ac\u2122 MAC addresses. To achieve this, the attackers had hardcoded a list of MAC addresses in the trojanized samples and this list was used to identify the actual intended targets of this massive operation. We were able to extract more than 600 unique MAC addresses from over 200 samples used in this attack. Of course, there might be other samples out there with different MAC addresses in their list.",
+        "Tag": [
+          {
+            "colour": "#00223b",
+            "local": false,
+            "name": "osint:source-type=\"blog-post\"",
+            "relationship_type": ""
+          }
+        ]
+      },
+      {
+        "category": "Network activity",
+        "comment": "",
+        "deleted": false,
+        "disable_correlation": false,
+        "timestamp": "1553609721",
+        "to_ids": true,
+        "type": "domain",
+        "uuid": "5c9a33f9-2020-4101-928d-479e950d210f",
+        "value": "asushotfix.com"
+      },
+      {
+        "category": "Network activity",
+        "comment": "",
+        "deleted": false,
+        "disable_correlation": false,
+        "timestamp": "1553609721",
+        "to_ids": true,
+        "type": "ip-dst",
+        "uuid": "5c9a33f9-88fc-48a0-a359-4453950d210f",
+        "value": "141.105.71.116"
+      },
+      {
+        "category": "Network activity",
+        "comment": "Some of the URLs used to distribute the compromised packages",
+        "deleted": false,
+        "disable_correlation": false,
+        "timestamp": "1553609829",
+        "to_ids": true,
+        "type": "url",
+        "uuid": "5c9a3465-9d28-4850-b023-4764950d210f",
+        "value": "http://liveupdate01.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER365.zip"
+      },
+      {
+        "category": "Network activity",
+        "comment": "Some of the URLs used to distribute the compromised packages",
+        "deleted": false,
+        "disable_correlation": false,
+        "timestamp": "1553609829",
+        "to_ids": true,
+        "type": "url",
+        "uuid": "5c9a3465-66cc-416c-a6fd-4ca0950d210f",
+        "value": "https://liveupdate01s.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER362.zip"
+      },
+      {
+        "category": "Network activity",
+        "comment": "Some of the URLs used to distribute the compromised packages",
+        "deleted": false,
+        "disable_correlation": false,
+        "timestamp": "1553609829",
+        "to_ids": true,
+        "type": "url",
+        "uuid": "5c9a3465-d084-4aaf-8fea-42ac950d210f",
+        "value": "https://liveupdate01s.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER360.zip"
+      },
+      {
+        "category": "Network activity",
+        "comment": "Some of the URLs used to distribute the compromised packages",
+        "deleted": false,
+        "disable_correlation": false,
+        "timestamp": "1553609829",
+        "to_ids": true,
+        "type": "url",
+        "uuid": "5c9a3465-934c-4151-a89c-4162950d210f",
+        "value": "https://liveupdate01s.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER359.zip"
+      }
+    ],
+    "Object": [
+      {
+        "comment": "",
+        "deleted": false,
+        "description": "File object describing a file with meta-information",
+        "meta-category": "file",
+        "name": "file",
+        "template_uuid": "688c46fb-5edb-40a3-8273-1af7923e2215",
+        "template_version": "16",
+        "timestamp": "1553610022",
+        "uuid": "5c9a3526-754c-4934-8909-4a25950d210f",
+        "Attribute": [
+          {
+            "category": "Payload delivery",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": true,
+            "object_relation": "filename",
+            "timestamp": "1553610022",
+            "to_ids": true,
+            "type": "filename",
+            "uuid": "5c9a3526-1468-41bc-a4d4-464c950d210f",
+            "value": "Liveupdate_Test_VER365.zip"
+          },
+          {
+            "category": "Payload delivery",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": false,
+            "object_relation": "md5",
+            "timestamp": "1553610022",
+            "to_ids": true,
+            "type": "md5",
+            "uuid": "5c9a3526-4a0c-4636-9046-450a950d210f",
+            "value": "aa15eb28292321b586c27d8401703494"
+          },
+          {
+            "category": "Payload delivery",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": false,
+            "object_relation": "sha256",
+            "timestamp": "1553610022",
+            "to_ids": true,
+            "type": "sha256",
+            "uuid": "5c9a3526-3304-4b52-9675-42d8950d210f",
+            "value": "bebb16193e4b80f4bc053e4fa818aa4e2832885392469cd5b8ace5cec7e4ca19"
+          },
+          {
+            "category": "Other",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": true,
+            "object_relation": "file-encoding",
+            "timestamp": "1553610022",
+            "to_ids": false,
+            "type": "text",
+            "uuid": "5c9a3526-c768-4246-ac25-4a92950d210f",
+            "value": "Adobe-Standard-Encoding"
+          },
+          {
+            "category": "Other",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": true,
+            "object_relation": "state",
+            "timestamp": "1553610022",
+            "to_ids": false,
+            "type": "text",
+            "uuid": "5c9a3526-75e4-454e-9f6f-4f54950d210f",
+            "value": "Malicious"
+          }
+        ]
+      },
+      {
+        "comment": "",
+        "deleted": false,
+        "description": "File object describing a file with meta-information",
+        "meta-category": "file",
+        "name": "file",
+        "template_uuid": "688c46fb-5edb-40a3-8273-1af7923e2215",
+        "template_version": "15",
+        "timestamp": "1553684870",
+        "uuid": "537ea655-a98c-4e82-be08-82c443bb1cf5",
+        "ObjectReference": [
+          {
+            "comment": "",
+            "object_uuid": "537ea655-a98c-4e82-be08-82c443bb1cf5",
+            "referenced_uuid": "d2b9c7e0-17ac-4a21-8d16-a5c22bc59962",
+            "relationship_type": "analysed-with",
+            "timestamp": "1553684870",
+            "uuid": "5c9b5986-3010-4931-93bf-448b950d210f"
+          }
+        ],
+        "Attribute": [
+          {
+            "category": "Payload delivery",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": false,
+            "object_relation": "md5",
+            "timestamp": "1553610022",
+            "to_ids": true,
+            "type": "md5",
+            "uuid": "f9f0c999-5125-42da-bb3e-4716be34c417",
+            "value": "aa15eb28292321b586c27d8401703494"
+          },
+          {
+            "category": "Payload delivery",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": false,
+            "object_relation": "sha1",
+            "timestamp": "1553610022",
+            "to_ids": true,
+            "type": "sha1",
+            "uuid": "5de74358-8ffd-4a4e-bc6f-ed213154f024",
+            "value": "69c08086c164e58a6d0398b0ffdcb957930b4cf2"
+          },
+          {
+            "category": "Payload delivery",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": false,
+            "object_relation": "sha256",
+            "timestamp": "1553610022",
+            "to_ids": true,
+            "type": "sha256",
+            "uuid": "ba0f1ab3-ee2e-4063-858d-fa78a3ecb2b6",
+            "value": "bebb16193e4b80f4bc053e4fa818aa4e2832885392469cd5b8ace5cec7e4ca19"
+          }
+        ]
+      },
+      {
+        "comment": "",
+        "deleted": false,
+        "description": "VirusTotal report",
+        "meta-category": "misc",
+        "name": "virustotal-report",
+        "template_uuid": "d7dd0154-e04f-4c34-a2fb-79f3a3a52aa4",
+        "template_version": "2",
+        "timestamp": "1553684870",
+        "uuid": "d2b9c7e0-17ac-4a21-8d16-a5c22bc59962",
+        "Attribute": [
+          {
+            "category": "Other",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": false,
+            "object_relation": "last-submission",
+            "timestamp": "1553610022",
+            "to_ids": false,
+            "type": "datetime",
+            "uuid": "87e5433a-a1ed-4904-8270-06888e4ae806",
+            "value": "2019-03-27T08:56:52"
+          },
+          {
+            "category": "Payload delivery",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": false,
+            "object_relation": "permalink",
+            "timestamp": "1553610022",
+            "to_ids": false,
+            "type": "link",
+            "uuid": "72c6e7c9-8c37-4da4-9e25-c46786a7b4c4",
+            "value": "https://www.virustotal.com/file/bebb16193e4b80f4bc053e4fa818aa4e2832885392469cd5b8ace5cec7e4ca19/analysis/1553677012/"
+          },
+          {
+            "category": "Payload delivery",
+            "comment": "",
+            "deleted": false,
+            "disable_correlation": true,
+            "object_relation": "detection-ratio",
+            "timestamp": "1553610022",
+            "to_ids": false,
+            "type": "text",
+            "uuid": "d024a395-7683-4662-b1ea-2bcb72aca5bc",
+            "value": "34/63"
+          }
+        ]
+      }
+    ]
+  }
+}

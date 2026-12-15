@@ -1,0 +1,21 @@
+1. Progress since last meeting
+	• cleanup (readme, requirements etc) 
+	• added company profile
+	• can classify multiple events and the ones that match the profile are displayed
+
+2. Discussion
+	• extended profile and then ask if the event is related to the profile.
+	• MCP server to search the web for the company in the profile / ask LLM for company data
+	• web search for the SIREN
+	• api key from the website (https://annuaire-entreprises.data.gouv.fr/entreprise/banque-de-france-bdf-572104891)
+    
+3. What to do for next meeting
+	• run pod to do batch tests (test the url function on hundreds of events) 
+	• new agent that helps complete profile with web search / api
+	• create the profile - needs to be saved in a small database
+	• maybe a new agent that summarizes a profile to reduce the token size for smaller models
+	• demonstrate the tools and agents and mcp so the project lasts longer
+
+
+
+next meeting: Thursday 8:30am

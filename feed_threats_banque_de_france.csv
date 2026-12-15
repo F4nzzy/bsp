@@ -1,0 +1,175 @@
+﻿event_id,date,title,sector (Qwen3-32B),why it is a threat
+f88ee265-c1d6-4642-824a-986dae80c7b6,2026-02-18,PFCloud · Bulletproof Hosting · Datacarry Ransomware,Not sector-specific,mentions France
+5e5bc49f-4007-4921-bfdb-a289e4ef9fde,2025-12-18,XCTDH Crypto Heist Part 4 - Nick Smart and Andrii Sovershennyi,Financials,targets the Financials sector
+fbf8c6e8-5e74-493f-9699-ec352bcc179c,2025-11-18,XCTDH Crypto Heist Part 3 - Yashraj Solanki,Financials,targets the Financials sector
+7cd52cc4-93f7-477f-ba7c-7f9d0ea67ea9,2025-10-29,XCTDH Crypto Heist Part 1 - Ellis Stannard,Financials,targets the Financials sector
+e73730af-7409-4d76-aa96-f174ece74809,2025-10-29,XCTDH Crypto Heist Part 2 - Ellis Stannard,Financials,targets the Financials sector
+d1c399c5-3b2e-4f4d-aef6-6ccfe93cd1ec,2025-01-13,"""Packets everywhere!"" report about delivery abuse system and phishing",Not sector-specific,mentions France
+3594b211-1c7c-4e20-8c85-62564c2e7267,2024-08-23,OSINT - NGate Android malware relays NFC traffic to steal cash,Financials,targets the Financials sector
+0420f1c3-4b8d-4875-854e-5cb5f02408ca,2024-08-21,OSINT - Major Payment Disruption: Ransomware Strikes Indian Banking Infrastructure,Financials,targets the Financials sector
+47bc8ca0-5956-441a-9b26-a6da7e10376b,2023-09-08,Police.CH - Erpresserische Kryptowährung-Adressen,Financials,targets the Financials sector
+78deca96-305c-4582-9cd8-c5c39dcc2ab1,2023-01-10,OSINT (VT Collection) - GodFather Malware Returns Targeting Banking Users,Financials,targets the Financials sector
+7360197a-48e6-4792-b7c6-5d616d5c79c9,2022-09-12,Hezb cryptomining malware,Financials,targets the Financials sector
+42e5a5d8-59d6-4075-9c9d-2d334b9d74e1,2022-09-06,DangerousSavanna: Two-year long campaign targets financial institutions in French-speaking Africa,Financials,targets the Financials sector
+f1bb8c57-f133-449e-974d-4fb0156050e1,2022-07-08,CSSF - Warnings,Financials,targets the Financials sector
+65475a3f-5488-4cf8-b9da-29714522e9ae,2022-06-03,CISA - MAR-10382254.r1.v1: XMRIG Cryptominer,Financials,targets the Financials sector
+ff6b1c02-8c44-4646-9d3f-9a831b5ba006,2022-05-11,Phishing La Banque Postale - Lookyloo Capture (http://one.doesntexist.com/p/b2ba4),Financials,targets the Financials sector
+c65578dd-3d7d-4a1a-bc30-7d12af38a59a,2022-04-19,TraderTraitor: North Korean State-Sponsored APT Targets Blockchain Companies,Financials,targets the Financials sector
+eb4ee171-8930-4c15-8917-9af8775417fb,2021-02-16,CERT-FR report extended - sandworm intrusion set campaign targeting Centreon systems,Information Technology,mentions France
+5edf24d5-6b5c-4e65-bc89-426e950d210f,2020-06-09,OSINT - IQ-FA006:Dridex XLS Documents with Fancy Lures,Financials,targets the Financials sector
+5e9f7d98-9fc0-4e7b-9d54-41a4950d210f,2020-04-21,Trickbot to Pyxie,Financials,targets the Financials sector
+5e6f3fa2-ed28-484c-97ad-4b9e02de0b81,2020-03-16,OSINT - revengeRAT targeting France,Not sector-specific,mentions France
+5e4b486e-9968-4af1-87dc-4ff4950d210f,2020-02-18,Trickbot and AdFind Recon,Financials,targets the Financials sector
+5e2c4c13-1f64-4e4e-8165-4801950d210f,2020-01-25,Emotet/Trickbot,Financials,targets the Financials sector
+5e263cf3-b1f8-4393-ad21-42a3950d210f,2020-01-20,XMRig and OPSEC Fail,Financials,targets the Financials sector
+5e149458-bdf4-4f6a-8e1c-8f1102de0b81,2020-01-07,OSINT - Spam via mobile phone,Financials,targets the Financials sector
+5df0b000-ce20-4cee-89d6-1e9f950d210f,2019-12-11,OSINT - trickbot cashcore hashes,Financials,targets the Financials sector
+5defbf60-c77c-4611-b627-03e368f8e8cf,2019-12-10,2019-12-10: TrickBot Project â€œAnchor:â€ Window Into Sophisticated Operation,Financials,targets the Financials sector
+5dd6477f-5d64-4026-bb9f-4cff950d210f,2019-11-21,OSINT -  Wrong hashes (from getmonero.org) #6151 - malicious binaries,Financials,targets the Financials sector
+5dd5a9e7-72a8-4b7e-b0c3-49e702de0b81,2019-11-20,OSINT - Trojan.ElectrumDoSMiner -  a Trojan responsible for the denial of service attacks against Electrum bitcoin wallets.,Financials,targets the Financials sector
+5d886859-bb5c-45b5-b922-4925950d210f,2019-09-20,OSINT - Emotet Updated C2 Info 9/20,Financials,targets the Financials sector
+5d832991-f5e4-4623-945f-4bf6950d210f,2019-09-19,OSINT - New Gootkit Banking Trojan campaign against Italian Companies and Users.,Financials,targets the Financials sector
+5d5fb3ac-ae54-42d3-9fe7-4d65950d210f,2019-08-23,OSINT - Emotet is back,Financials,targets the Financials sector
+5d47cdea-435c-45aa-8db0-4693950d210f,2019-08-05,OSINT - From Carnaval to Cinco de Mayo â€“ The journey of Amavaldo,Financials,targets the Financials sector
+5d00a18b-fa28-4f72-bd72-4e6a950d210f,2019-06-12,OSINT - ThreatHunting/India/,Financials,targets the Financials sector
+5cf900bc-28e0-4bed-93a9-5225950d210f,2019-06-06,OSINT - Gaining New Visibility into Financial Threats,Financials,targets the Financials sector
+5cf3787c-625c-4782-9f1a-da8f950d210f,2019-06-02,OSINT -  10 years of virtual dynamite: A high-level retrospective of ATM malware,Financials,targets the Financials sector
+5ce8f7f8-8584-40c3-b33b-4660950d210f,2019-05-25,OSINT -   Sorpresa! JasperLoader targets Italy with a new bag of tricks,Financials,targets the Financials sector
+5cc3fa33-2fac-4dbd-9e06-60de02de0b81,2019-04-27,OSINT - BabyShark Malware Part Two â€“ Attacks Continue Using KimJongRAT and PCRat,Financials,targets the Financials sector
+5cc209b3-82e0-4d0e-980d-4a6002de0b81,2019-04-25,OSINT - Threat Actor TA505 Targets Financial Enterprises Using LOLBins and a New Backdoor Malware,Financials,targets the Financials sector
+5cd14624-0b24-4386-85f5-4e5e950d210f,2019-04-22,OSINT - CARBANAK Week - Fire Eye,Financials,targets the Financials sector
+5caefb63-cb90-4a86-abc2-4fcc950d210f,2019-04-11,OSINT - OSINT Reporting Regarding DPRK and TA505 Overlap,Financials,targets the Financials sector
+5c687cb3-08c4-46d3-9981-093702de0b81,2019-02-16,Fake amf-fr.org website delivering malicious Word document and binaries,Financials,targets the Financials sector
+5c687e12-522c-41f4-a498-486d02de0b81,2019-02-16,VMRay Analyzer Report for Sample #252574 (related amf-fr.org),Financials,targets the Financials sector
+5c5d6a71-da60-46ba-bc18-42d4950d210f,2019-02-08,OSINT - DanaBot updated with new C&C communication,Financials,targets the Financials sector
+5c6baef6-fca0-446e-b0b1-ac45950d210f,2019-02-01,Financial - socgen-compliance.com fake website delivering malicious documents,Financials,targets the Financials sector
+5c5331ac-c160-4a17-a34f-3da568f8e8cf,2019-01-31,"2019-01-31: ISFB v2 Installs Dridex ""3101""",Financials,targets the Financials sector
+5c47f54e-1cf4-48d1-b188-245768f8e8cf,2019-01-23,2019-01-22: Emotet->TrickBot,Financials,targets the Financials sector
+5c3c4a6d-15f0-4133-baff-3c2c68f8e8cf,2019-01-14,2019-01-10: North Korea Lazarus Targeting REDBANC,Financials,targets the Financials sector
+5c38eb9d-a470-4466-8aa5-461802de0b81,2019-01-11,ServHelper and FlawedGrace - New malware introduced by TA505,Financials,targets the Financials sector
+5c225981-ae64-4141-8a37-430a02de0b81,2018-12-25,OSINT - Destructive Shamoon Malware Continues its Return with a New Anti-American Message,Not sector-specific,mentions France
+5bfc6891-b838-44fe-bc17-16b702de0b81,2018-11-26,OSINT - `event-stream` dependency attack steals wallets from users of copay,Financials,targets the Financials sector
+5bec7912-23c8-4a0a-9597-4818950d210f,2018-11-14,OSINT - Big Game Hunting: The Evolution of INDRIK SPIDER From Dridex Wire Fraud to BitPaymer Targeted Ransomware,Financials,targets the Financials sector
+5bc60f40-929c-4fed-b93d-44e9950d210f,2018-10-16,OSINT - 2018-10-09 - HANCITOR INFECTION WITH ZEUS PANDA BANKER,Financials,targets the Financials sector
+5bbe09c9-9040-4415-bd25-45b7950d210f,2018-10-10,"OSINT - Threat Spotlight: Panda Banker Trojan Targets the US, Canada and Japan",Financials,targets the Financials sector
+5bb3b566-b054-436e-aabf-4bd902de0b81,2018-10-02,OSINT - CIG Circular 66  â€“ FASTCash  ATM Cash  Out Campaign,Financials,targets the Financials sector
+5b9663f7-91d0-4bcb-ad23-4637950d210f,2018-08-23,OSINT -  Operation AppleJeus: Lazarus hits cryptocurrency exchange with fake installer and macOS malware,Financials,targets the Financials sector
+5b7d1f89-9148-4961-b56f-9168950d210f,2018-08-21,OSINT - Microsoft Disrupts APT28 Hacking Campaign Aimed at US Midterm Elections,Not sector-specific,mentions France
+5b6aad49-a01c-4070-aba8-4b32950d210f,2018-08-08,OSINT - CYBER THREATSCAPE  REPORT 2018 - MIDYEAR CYBERSECURITY  RISK REVIEW,Financials,targets the Financials sector
+5b68aa4f-fac0-4ebe-a647-b1380acd0835,2018-08-06,"RBC Themed Phish, Obfuscated Javascript in .htm attachment",Financials,targets the Financials sector
+5b61a496-b034-4321-9406-e0330acd0835,2018-08-01,Talos Blog: Multiple Cobalt Personality Disorder,Financials,targets the Financials sector
+5b646415-7b48-40d5-86b4-c0070acd0835,2018-08-01,"Ursnif, MALWAREMESSIAGH",Financials,targets the Financials sector
+5b577bf2-48d4-492f-bd9d-c7f90acd0835,2018-07-24,Hancitor Intel,Financials,targets the Financials sector
+5b597959-6310-43e8-80b2-4d30950d210f,2018-07-24,OSINT - Kronos Reborn,Financials,targets the Financials sector
+5b3b7b62-5728-4980-937b-40240acd0835,2018-07-03,Clipboard CryptoCoin Hijacker,Financials,targets the Financials sector
+5b337664-88a4-4764-a97f-205b0acd0835,2018-06-27,Blog Post: EMOTET INFECTION WITH ICEDID,Financials,targets the Financials sector
+5b310846-157c-46d7-8141-89f00acd0835,2018-06-25,"Registrant Tracking for ""earthalgerrity@armyspy.com""",Financials,targets the Financials sector
+5b28ffbe-0118-409f-8f26-4f0e950d210f,2018-06-19,OSINT - Malware That Hit Pyeongchang Olympics Deployed in New Attacks,Financials,targets the Financials sector
+5b28113a-05b8-4913-8fdb-27410acd0835,2018-06-18,bank phishing domains,Financials,targets the Financials sector
+5b276228-9270-42f9-9ecd-4a81950d210f,2018-06-15,"Clipboard Hijacker Targeting Bitcoin & Ethereum Users Infects Over 300,0000 PCs",Financials,targets the Financials sector
+5b1e9c95-75a8-4132-93e5-58ed0acd0835,2018-06-07,Trend Micro Blog: New KillDisk Variant Hits Latin American Financial Organizations Again,Financials,targets the Financials sector
+5b167b4f-5038-42e4-9a45-dfd00acd0835,2018-06-05,"#TrickBot banker updates to group_tag """"tt0002"" version ""1000206""",Financials,targets the Financials sector
+5b0e8c35-c968-4704-983c-b77b0acd0835,2018-05-30,"""TrickBot"" and ""IcedID"" Botnet IOCs",Financials,targets the Financials sector
+5b072226-9b38-47c4-a948-0a8d0acd0835,2018-05-24,Wells Fargo Phish,Financials,targets the Financials sector
+5b04369a-e36c-44c1-986f-08ef0acd0835,2018-05-22,TrickBot pir4 loader config,Financials,targets the Financials sector
+5af9eb11-bba8-46ab-acc0-b75e0acd0835,2018-05-14,Panda Malware Broadens - F5 Blog,Financials,targets the Financials sector
+5ace0663-370c-40d0-b651-44f4950d210f,2018-04-10,OSINT -  IcedID Banking Trojan Teams up with Rovnix for Distribution,Financials,targets the Financials sector
+5b1e2aab-9e84-4908-9db2-4bb8950d210f,2018-03-15,"OSINT -  Goodfellas, the Brazilian carding scene is after you",Financials,targets the Financials sector
+5a7238f2-7ea4-499a-89f6-450b02de0b81,2018-01-31,OSINT - Smominru Monero mining botnet making millions for operators,Financials,targets the Financials sector
+5a54778c-3dac-4d36-b7c3-4d6e02de0b81,2018-01-09,OSINT - A North Korean Monero Cryptocurrency Miner,Financials,targets the Financials sector
+5a3b6be0-1924-4671-8829-d895950d210f,2017-12-19,OSINT - North Korea Bitten by Bitcoin Bug: Financially motivated campaigns reveal new dimension of the Lazarus Group,Financials,targets the Financials sector
+5a39216d-e93c-4046-8ff5-bfd8950d210f,2017-12-11,OSINT - Banking malware on Google Play targets Polish banks,Financials,targets the Financials sector
+5a25117c-6260-44a1-91b4-489d02de0b81,2017-12-04,OSINT - Gaffe Reveals Full List of Targets in Spear Phishing Attack Using Cobalt Strike Against Financial Institutions,Financials,targets the Financials sector
+5a391a35-45c8-4e0b-b580-4cdc950d210f,2017-12-03,OSINT - The Emotet Banking Trojan: Analysis of Dropped Malware Morphing at Scale,Financials,targets the Financials sector
+5a214d9a-ed50-4a33-8812-491a950d210f,2017-11-29,OSINT - Fake Windows Troubleshooting Support Scam Uploads Screenshots & Uses Paypal,Financials,targets the Financials sector
+5a3a297f-95a8-418e-a949-484f950d210f,2017-11-09,OSINT - How Mobile Bankbots Disguise as Perfectly Trustworthy Apps,Financials,targets the Financials sector
+59cd5d0e-8280-4acd-a27e-427302de0b81,2017-09-28,OSINT -  Banking Trojan Attempts To Steal Brazillion$,Financials,targets the Financials sector
+5a3bcbe0-3d70-427d-8744-4bdb950d210f,2017-09-13,OSINT - DownAndExec: Banking malware utilizes CDNs in Brazil,Financials,targets the Financials sector
+59b7cd9e-57e4-42c6-b1ce-440d950d210f,2017-09-12,"M2M -  Locky 2017-09-11/11 : Affid=3, "".lukitus"" : ""Bankwest - You have a new eStatement"" - /statement.html links",Financials,targets the Financials sector
+59b63beb-1a3c-4144-83e6-167c950d210f,2017-09-09,OSINT - Malware Group Uses Facebook CDN to Bypass Security Solutions,Financials,targets the Financials sector
+59ad5d34-5dc0-46fb-8ecf-47a9950d210f,2017-09-01,"OSINT - Emotet Trojan Acts as Loader, Spreads Automatically",Financials,targets the Financials sector
+59a25cc4-e870-4bef-a7d1-48a802de0b81,2017-08-27,OSINT - Ukrainian Financial Institutions Targeted by Wave of Malicious EPS File Attacks,Financials,targets the Financials sector
+599fc448-9ed0-46eb-89ae-93c2950d210f,2017-08-25,Malspam 2017-08-25 'Your Sage subscription invoice is ready',Financials,targets the Financials sector
+599bfa79-e7e0-44a9-a0fb-5bfb950d210f,2017-08-21,"OSINT - Emotet, New high-volume spam campaign has links pointing to malicious documents that download banking Trojan",Financials,targets the Financials sector
+59b2544f-ada4-4fc3-9d6a-4165950d210f,2017-08-21,OSINT - Cryptocurrency Miner Uses WMI and EternalBlue To Spread Filelessly,Financials,targets the Financials sector
+5997e84c-58b8-4652-a5cc-7d9602de0b81,2017-08-19,OSINT - EngineBox Malware Supports 10+ Brazilian Banks,Financials,targets the Financials sector
+59934c13-6410-44a8-9ebe-47fe02de0b81,2017-08-15,OSINT - ShadowPad in corporate networks,Financials,targets the Financials sector
+598626ea-83e0-4b11-a9a5-485b950d210f,2017-08-05,OSINT - Tale of the Two Payloads â€“ TrickBot and Nitol,Financials,targets the Financials sector
+5980127d-ada0-479d-b976-c51d02de0b81,2017-08-01,OSINT - A new era in mobile banking Trojans,Financials,targets the Financials sector; mentions France
+599fface-7180-4d35-ad21-4808950d210f,2017-07-27,OSINT - New Version of â€œTrickbotâ€ Adds Worm Propagation Module,Financials,targets the Financials sector
+59a3bc82-f214-4bef-ab11-461b950d210f,2017-07-24,OSINT - Ursnif variant found using mouse movement for decryption and evasion,Financials,targets the Financials sector
+59722019-3260-4062-bec5-4eea950d210f,2017-07-21,OSINT - Linux.Bew: un backdoor para el minado de Bitcoin,Financials,targets the Financials sector
+5968d903-8e18-438e-8d33-4792950d210f,2017-07-14,M2M -  #trickbot Lloyds Bank,Financials,targets the Financials sector
+5948c00e-8440-4137-9952-a922950d210f,2017-06-20,"OSINT -  McAfee Discovers Pinkslipbot Exploiting Infected Machines as Control Servers; Releases Free Tool to Detect, Disable Trojan",Financials,targets the Financials sector
+5943a31f-8a90-4206-b02e-4b5b950d210f,2017-06-16,M2M -  #LokiBot goes  with SWIFT theme,Financials,targets the Financials sector
+593a42a0-7298-4e35-9443-4ed0950d210f,2017-06-09,"M2M -  Dridex 2017-06-05 : botnet 7200 - ""Invoice"" - ""A4 Inv_Crd 12345.pdf""",Financials,targets the Financials sector
+593a7cae-4748-4556-b20e-4644950d210f,2017-06-09,"M2M -  Trickbot 2017-06-09 : mac1 : ""Facture AA-123-RR"" / ""Copy Credit Note"" - ""1234567.zip""",Financials,targets the Financials sector
+59282239-845c-495d-b3db-4ebb950d210f,2017-05-26,OSINT - Analysis of Emotet v4,Financials,targets the Financials sector
+591df523-1b50-4547-ae34-4dca02de0b81,2017-05-18,OSINT - Will Astrum Fill the Vacuum in the Exploit Kit Landscape?,Financials,targets the Financials sector
+59186a46-6d0c-4359-a644-c061950d210f,2017-05-14,OSINT - Alert (TA17-132A) Indicators Associated With WannaCry Ransomware,Not sector-specific,mentions France
+591334cc-3b68-47fc-acc9-4763950d210f,2017-05-10,"Password-protected docs 2017-05-10 : Ursnif 2002 - ""payment confirmation.ab1_c23def4lg56hi#78j.docx""",Financials,targets the Financials sector
+5902dd26-4a34-4d46-be1f-45f8950d210f,2017-04-28,OSINT - Similarities Between Carbanak and FIN7 Malware Suggest Actors Are Closely Related,Financials,targets the Financials sector
+58e902cd-dae8-49b9-882b-186c02de0b81,2017-04-08,OSINT - Analysis of Malware in Brazilian Bank Attack Reveals Prolonged Campaign,Financials,targets the Financials sector
+58e73aab-3530-44d8-94b7-4cbf950d210f,2017-04-04,"OSINT - High-Volume Dridex Campaigns Return, First to Hit Millions Since June 2016",Financials,targets the Financials sector
+58d38baa-a47c-40c5-8c8f-45b4950d210f,2017-03-23,OSINT -  Winnti Abuses GitHub for C&C Communications,Financials,targets the Financials sector
+58aafac5-c984-43f3-a1b9-493e950d210f,2017-02-20,OSINT - LAZARUSâ€™ FALSE FLAG MALWARE,Financials,targets the Financials sector
+58ab3fb6-6c3c-49e3-8294-b3f202de0b81,2017-02-20,OSINT - The Rise of Dridex and the Role of ESPs,Financials,targets the Financials sector
+58a883f4-a2f8-4901-9d5f-a16602de0b81,2017-02-18,OSINT - Demystifying targeted malware used against Polish banks,Financials,targets the Financials sector
+58a1dcbc-4d5c-4267-995a-498b950d210f,2017-02-13,OSINT - Fileless attacks against enterprise networks,Financials,targets the Financials sector
+58a0ae18-4554-4af8-a66b-459802de0b81,2017-02-12,OSINT - Attackers target dozens of global banks with new malware,Financials,targets the Financials sector
+5894bd56-d458-489f-a692-41d102de0b81,2017-02-03,OSINT: Malicious software targeting financial sector internals,Financials,targets the Financials sector
+588a7bc4-7a38-45c7-bc6f-215902de0b81,2017-01-26,"OSINT - Dridex Banking Trojan Returns, Leverages New UAC Bypass Method",Financials,targets the Financials sector
+587e787d-c9f8-4132-9673-4d8402de0b81,2017-01-17,OSINT - CARBANAK GROUP USES GOOGLE FOR MALWARE COMMAND-AND-CONTROL,Financials,targets the Financials sector
+5878acc1-7fdc-4ec3-9e09-47d4950d210f,2017-01-13,OSINT - Targeted Threat Leads to Keylogger via Fake Silverlight Update,Financials,targets the Financials sector
+58773a18-6384-4c59-8264-4400950d210f,2017-01-12,OSINT - New Variant of Ploutus ATM Malware Observed in the Wild in Latin America,Financials,targets the Financials sector
+5870f2f5-5744-4ded-a6f5-469c950d210f,2017-01-07,OSINT - 2016 Updates to Shifu Banking Trojan,Financials,targets the Financials sector
+5870f5e0-ff9c-414f-ad38-46d4950d210f,2017-01-07,OSINT - The curious case of a Sundown EK variant dropping a Cryptocurrency Miner,Financials,targets the Financials sector
+58503e2f-4c78-442d-833f-8ad202de0b81,2016-12-13,OSINT - The rise of TeleBots: Analyzing disruptive KillDisk attacks,Financials,targets the Financials sector
+584003cf-ec58-48c8-933e-4172950d210f,2016-12-01,"OSINT - New SmsSecurity Variant Roots Phones, Abuses Accessibility Features and TeamViewer",Financials,targets the Financials sector
+582ab1cc-31a4-48f2-a0a1-4966950d210f,2016-11-07,OSINT - Microsoft Word Intruder 8 Adds Support for Flash Vulnerability CVE-2016-4117,Financials,targets the Financials sector
+57fddaac-da34-43f7-8844-4430950d210f,2016-10-12,OSINT - Odinaff: New Trojan used in high level financial attacks,Financials,targets the Financials sector
+57dfe878-f93c-4eaa-baa9-085f0a950b0c,2016-09-19,Dridex IoC's,Financials,targets the Financials sector
+57dff9a6-b4b0-4e79-9271-4a10950d210f,2016-09-19,OSINT - Malicious Macros Add Sandbox Evasion Techniques to Distribute New Dridex,Financials,targets the Financials sector
+57cd5a06-59e0-44a8-9200-3306950d210f,2016-09-05,"Malspam 2016-09-05 (.js in .zip) - campaign: ""Credit card receipt""",Financials,targets the Financials sector
+57c6cb1f-5d40-49cc-a24a-4cb2950d210f,2016-08-31,"Malspam 2016-08-31 (.js in .zip) - campaign: ""bank transactions""",Financials,targets the Financials sector
+57c405cd-ab54-47b8-9eff-7a52950d210f,2016-08-29,"OSINT - Dridex Returns To Action For Smaller, More Targeted Attacks",Financials,targets the Financials sector
+57c4400e-1420-46f0-8837-41d7950d210f,2016-08-29,Bitcoinminer installed by malware,Financials,targets the Financials sector
+57bd7251-390c-4ee2-accd-4f69950d210f,2016-08-24,"Malspam 2016-08-24 (.js in .zip) - campaign: ""Statement""",Financials,targets the Financials sector
+57b585fe-ae40-42d8-bdd7-49d9950d210f,2016-08-16,OSINT Vawtrak C2 â€“ Pin it by Threat Geek,Financials,targets the Financials sector
+57b5b7eb-208c-4c32-ae59-4ec2950d210f,2016-08-12,OSINT Bad News Bears - Panda Banker Starts Looking More Like a Grizzly by ProofPoint,Financials,targets the Financials sector
+586ccbb7-3b08-4fdb-a034-4a8b950d210f,2016-07-26,OSINT - Threat Actors Using Legitimate PayPal Accounts To Distribute Chthonic Banking Trojan,Financials,targets the Financials sector
+5791cf23-9e10-4537-9f59-4c55950d210f,2016-07-22,"Malspam 2016-07-22 .js in .zip with embedded Locky (campaign: ""Financial statement"")",Financials,targets the Financials sector
+578cca12-1490-4cee-85de-4c29950d210f,2016-07-18,"Malspam 2016-07-18 .wsf (campaign: ""bank account report"")",Financials,targets the Financials sector
+5773b18a-9710-4337-ae4c-4014950d210f,2016-06-29,Malspam 2016-06-29 (campaign subject: 'Financial report'),Financials,targets the Financials sector
+57721a0d-8c48-47a5-86d4-458c950d210f,2016-06-28,OSINT - Retefe banking Trojan targets UK banking customers,Financials,targets the Financials sector
+575d6784-4218-4756-84f8-49e0950d210f,2016-06-12,OSINT -  Communications of the Bolek Trojan,Financials,targets the Financials sector
+57595892-e5f4-4419-b6dc-48df950d210f,2016-06-09,OSINT - LinkedIn information used to spread banking malware in the Netherlands,Financials,targets the Financials sector
+574efbb3-e924-4d54-a701-43a1950d210f,2016-06-01,OSINT - Ð‘Ð°Ð½ÐºÐ¾Ð²ÑÐºÐ¸Ð¹ Ñ‚Ñ€Ð¾ÑÐ½ÐµÑ† Lurk: ÑÐ¿ÐµÑ†Ð¸Ð°Ð»ÑŒÐ½Ð¾ Ð´Ð»Ñ Ð Ð¾ÑÑÐ¸Ð¸ (Banking Trojan Lurk: specially for Russia),Financials,targets the Financials sector
+5743f37c-c11c-426d-843b-4d83950d210f,2016-05-24,OSINT - Targeted Attacks against Banks in the Middle East,Financials,targets the Financials sector
+5735c472-124c-495e-bebd-4bc5950d210f,2016-05-13,OSINT - Cyber Heist Attribution,Financials,targets the Financials sector
+572efbbc-ba08-4a82-b879-400d02de0b81,2016-05-08,Fake scan campaings (20160505 - 20160507) using docm - Dridex,Financials,targets the Financials sector
+572f0929-9b8c-42de-adc6-450202de0b81,2016-05-08,OSINT - New Infostealer Trojan uses Fiddler Proxy & Json.NET,Financials,targets the Financials sector
+57232f8f-c210-454d-ad75-4d11950d210f,2016-04-29,"OSINT -  Over 100,000 South Korean Users Affected by BlackMoon Campaign",Financials,targets the Financials sector
+571de51c-4f04-491f-b34a-4567950d210f,2016-04-25,OSINT - TWO BYTES TO $951M (SWIFT payment system abuse),Financials,targets the Financials sector
+570cf5b5-18d4-474e-b41e-41f1950d210f,2016-04-12,Dridex (2016-04-12),Financials,targets the Financials sector
+56fad784-e8ec-4dcf-9384-47bf02de0b81,2016-03-29,OSINT - In the Shadows: Vawtrak Aims to Get Stealthier by adding New Data Cloaking,Financials,targets the Financials sector
+56f419c3-e67c-45fc-b3a6-40d5950d210f,2016-03-24,OSINT - Malware is being signed with multiple digital certificates to evade detection,Financials,targets the Financials sector
+56e96cfd-a958-4012-b575-4fe7950d210f,2016-03-16,OSINT - Malicious iBanking application with new uninstall countermeasures,Financials,targets the Financials sector
+56e87ebe-7b6c-4008-bcfd-42a302de0b81,2016-03-15,Dridex botnet 222 (20160315),Financials,targets the Financials sector
+56e27748-1864-476a-9c1c-4d10950d210f,2016-03-11,OSINT - Android banking trojan masquerades as Flash Player and bypasses 2FA,Financials,targets the Financials sector
+56e029d7-6afc-4654-a6a7-40bb950d210f,2016-03-09,Dridex (2016-03-09) - botnet 220,Financials,targets the Financials sector
+56d42420-c838-4c85-80ee-1365950d210f,2016-02-29,OSINT - ATMZombie: banking trojan in Israeli waters,Financials,targets the Financials sector
+56af4bee-eeb4-4145-b10f-4c7e950d210f,2016-01-16,OSINT Android.Bankosy: All ears on voice call-based 2FA by Symantec,Financials,targets the Financials sector
+566f49f8-1d78-4245-b80c-45b6950d210b,2015-12-03,OSINT Passive DNS ponmocup malware - 109.74.195.149 in VirusTotal,Financials,targets the Financials sector
+56313b33-93f0-426f-99ea-26bc950d210b,2015-10-20,OSINT Trojan.Win32.Banker.NWT by AlienVault and Telus,Financials,targets the Financials sector
+561d8626-9214-404c-bc01-4b56950d210b,2015-10-12,OSINT New Discovery: Ties Between Corebot and Darknet Crypt Service by Damballa,Financials,targets the Financials sector
+561d86b1-3fdc-4229-84dd-1048950d210b,2015-10-09,OSINT Dyre Malware Campaigners Innovate with Distribution Techniques by ProofPoint,Financials,targets the Financials sector
+560a3ca1-e110-476e-b730-4765950d210b,2015-09-28,OSINT Infected Korean Website Installs Banking Malware by Cyphort,Financials,targets the Financials sector
+560460c7-a840-4949-a92e-3c09950d210b,2015-09-24,OSINT Meet GreenDispenser: A New Breed of ATM Malware by ProofPoint,Financials,targets the Financials sector
+55eecc81-b630-4157-b757-e538950d210b,2015-09-08,OSINT Carbanak gang is back and packing new guns by Eset,Financials,targets the Financials sector
+55dc126c-1580-44c0-a6bd-44ba950d210b,2015-08-21,OSINT Tinted CVE decoy spearphising attempt on Central Bank of Armenia employees by BlueCoat,Financials,targets the Financials sector
+55d341da-f5d4-47a4-9095-467a950d210b,2015-06-30,OSINT Pony Up: Tracing Ponyâ€™s Threat Cycle and Multi-Stage Infection Chain by Damballa,Financials,targets the Financials sector
+55244f19-fc08-42e2-8cd9-42c7950d210b,2015-04-06,OSINT  Threat Spotlight: Spam Served With a Side of Dridex from Cisco Talos,Financials,targets the Financials sector
+545b456e-b8a4-45e0-a895-41c7950d210b,2014-11-05,OSINT Banking Trojan DRIDEX Uses Macros for Infection blog post from Trend Micro,Financials,targets the Financials sector
+5a3cc84d-2434-4ae6-8d76-c328950d210f,2014-10-08,OSINT - Sednit espionage group now using custom exploit kit,Financials,targets the Financials sector
+54b62236-69d4-4154-854a-4862950d210b,2014-09-05,"OSINT Cridex, Feodo, Geodo, Dridex, whats next? by abuse.ch",Financials,targets the Financials sector

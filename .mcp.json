@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sector-classifier": {
+      "command": "python",
+      "args": ["mcp_server.py"]
+    },
+    "profile-agent": {
+      "command": "python",
+      "args": ["profile_agent.py"]
+    }
+  }
+}

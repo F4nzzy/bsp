@@ -1560,5 +1560,1626 @@
       },
       "agreement": "1 of 3 models agree - check by hand"
     }
+  },
+  "4fe01c50-d249-4c4e-a5c7-624aaa0c173b": {
+    "title": "Maltrail IOC for 2026-04-05",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "08d290e0-3409-4766-843b-042d364b2187": {
+    "title": "Maltrail IOC for 2026-04-11",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "55c279fc-e814-4915-96dd-4f19950d210b": {
+    "title": "OSINT Revealing the Cyber-Kraken (Threat Group 3390 / Emissary Panda) by SecureWorks",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Industrials"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Industrials",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 3 models agree"
+    }
+  },
+  "55dc126c-1580-44c0-a6bd-44ba950d210b": {
+    "title": "OSINT Tinted CVE decoy spearphising attempt on Central Bank of Armenia employees by BlueCoat",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Financials"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Financials"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Communication Services"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Financials"
+        }
+      ],
+      "votes": {
+        "claude": "Financials",
+        "qwen": "Financials",
+        "laya": "Communication Services"
+      },
+      "agreement": "2 of 3 models agree"
+    }
+  },
+  "56f4132b-be7c-4d2a-a00c-4a91950d210f": {
+    "title": "OSINT - Petya Ransomware",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Information Technology"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Information Technology",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 3 models agree"
+    }
+  },
+  "57f64039-dec0-4c41-b2eb-42e7950d210f": {
+    "title": "Malspam 2016-10-06 (.js in .zip) - campaign: \"Your Order\"",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "58ad3fed-cc40-4087-a6f8-3ca5950d210f": {
+    "title": "OSINT - Additional Insights on Shamoon2",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Energy"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Utilities"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Energy",
+        "laya": "Utilities"
+      },
+      "agreement": "1 of 3 models agree - check by hand"
+    }
+  },
+  "563a0656-bfa0-4e80-90df-a033950d210b": {
+    "title": "OSINT Fidelis Threat Advisory #1019 Ratcheting Down on JSocket: A PC and Android Threat by Fidelis Cybersecurity",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "584a6066-ea54-4894-8e9f-4d6f950d210f": {
+    "title": "OSINT - New Scheme: Spread Popcorn Time Ransomware, get chance of free Decryption Key",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Consumer Discretionary"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Consumer Discretionary"
+      },
+      "agreement": "2 of 3 models agree"
+    }
+  },
+  "f0ef984c-2467-40aa-83c6-7c671a6379cb": {
+    "title": "OSINT -  BattleRoyal, DarkGate Cluster Spreads via Email and Fake Browser Updates",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "6cb37027-b16f-4d80-aa77-a0dfd2dfe872": {
+    "title": "Maltrail IOC for 2026-08-14",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "947d2ac1-3953-451f-8ae1-35e5c911978e": {
+    "title": "Maltrail IOC for 2026-08-13",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "58e3803b-3094-4457-a6f6-810d5bd94b6a": {
+    "title": "Maltrail IOC for 2026-08-12",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "b10656a2-7551-45ed-a0b1-d97fe3ef2b81": {
+    "title": "Maltrail IOC for 2026-08-11",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "0badeefd-70f0-46e6-87f4-a6f1454661f9": {
+    "title": "Maltrail IOC for 2026-08-10",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "118e66a6-103e-4d16-bf65-5ff0b6ecf532": {
+    "title": "Maltrail IOC for 2026-08-09",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "da6cf323-074f-4272-8ddd-8fddddac8690": {
+    "title": "Maltrail IOC for 2026-08-08",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "98fa60ea-d504-4e63-8766-d8c331f902e5": {
+    "title": "Maltrail IOC for 2026-08-07",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "92b57f45-754e-4180-9032-1fee1714bf71": {
+    "title": "Maltrail IOC for 2026-08-05",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "e785d271-54e2-4c3e-8101-346cb042dd29": {
+    "title": "Maltrail IOC for 2026-08-04",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "5ce193cb-d246-4291-8ef6-9187edc64582": {
+    "title": "Maltrail IOC for 2026-08-03",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "c2d3498b-60ea-4a1f-9a70-b3ff82056cb2": {
+    "title": "Maltrail IOC for 2026-08-02",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "183b6a5f-ebc1-4575-ac91-87e2e13c3731": {
+    "title": "Maltrail IOC for 2026-08-01",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "6f427901-14e3-4493-b8f8-65e99ca76bd6": {
+    "title": "Maltrail IOC for 2026-07-31",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "4aa998aa-09cf-46cb-9c63-449bc0943968": {
+    "title": "Maltrail IOC for 2026-07-30",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "9f824470-689b-4047-b487-03f572d4cb3f": {
+    "title": "Maltrail IOC for 2026-07-29",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "bcf9036e-b356-45a7-8191-dd4ffec7d159": {
+    "title": "Maltrail IOC for 2026-07-28",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "909dfd53-79b9-46d4-9be9-b1ca6ca848fb": {
+    "title": "Maltrail IOC for 2026-07-27",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "12e1fb42-310c-4e04-878a-d76bd485c85f": {
+    "title": "Maltrail IOC for 2026-07-26",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "fde8c224-d432-4ef4-bd2a-e6a7cbce079d": {
+    "title": "Maltrail IOC for 2026-07-25",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "7151fa00-6906-4647-9cb0-ccc84b29f277": {
+    "title": "Maltrail IOC for 2026-07-24",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "2c8e60a1-4fa6-4be4-b2e4-87966f87c3c1": {
+    "title": "Maltrail IOC for 2026-07-23",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "d9b9dbfc-bafc-45e6-a432-83d76d6c2847": {
+    "title": "Maltrail IOC for 2026-07-22",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "dfc9ef66-d6ff-4417-901f-801bb22384a3": {
+    "title": "Maltrail IOC for 2026-07-21",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 2 models agree"
+    }
+  },
+  "5a63182c-6bc4-4774-99d4-04070a00020f": {
+    "title": "Malware collected via pastebin",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Information Technology"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Information Technology",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 3 models agree"
+    }
+  },
+  "5b2f3583-d514-458a-a12e-480a02de0b81": {
+    "title": "OSINT - Tick Group Weaponized Secure USB Drives to Target Air-Gapped Critical Systems",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Industrials"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Industrials"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Industrials"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Industrials"
+        }
+      ],
+      "votes": {
+        "claude": "Industrials",
+        "qwen": "Industrials",
+        "laya": "Industrials"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "5bfc6891-b838-44fe-bc17-16b702de0b81": {
+    "title": "OSINT - `event-stream` dependency attack steals wallets from users of copay",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Financials"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Information Technology"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Financials"
+        }
+      ],
+      "votes": {
+        "claude": "Financials",
+        "qwen": "Information Technology",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "1 of 3 models agree - check by hand"
+    }
+  },
+  "5c9a14a9-fdb0-4cc9-bd13-4cbf950d210f": {
+    "title": "OSINT -  Operation ShadowHammer",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Information Technology"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Information Technology"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Communication Services"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Information Technology"
+        }
+      ],
+      "votes": {
+        "claude": "Information Technology",
+        "qwen": "Information Technology",
+        "laya": "Communication Services"
+      },
+      "agreement": "2 of 3 models agree"
+    }
+  },
+  "5cf51bbd-6180-4dc7-a2dd-4baa950d210f": {
+    "title": "OSINT - FlawedAmmy RAT",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Information Technology"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Information Technology",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 3 models agree"
+    }
+  },
+  "54f8688d-9444-4033-82fb-3c19950d210b": {
+    "title": "OSINT Threat Spotlight: Angler Lurking in the Domain Shadows by Cisco Talos group",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "557e78b6-91ec-4123-87df-424f950d210b": {
+    "title": "OSINT  Evilgrab Delivered by Watering Hole Attack on President of Myanmar\u00e2\u20ac\u2122s Website by Palo Alto Unit 42",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "570d57de-f49c-421d-a28d-4d5f950d210f": {
+    "title": "OSINT - MS Office exploit analysis \u00e2\u20ac\u201c CVE-2015-1641",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Information Technology"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Real Estate"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Information Technology",
+        "laya": "Real Estate"
+      },
+      "agreement": "1 of 3 models agree - check by hand"
+    }
+  },
+  "577c1528-e5dc-49ef-92c0-404d02de0b81": {
+    "title": "OSINT - From Humming Bad to Worse",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Communication Services"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Information Technology"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Communication Services"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Communication Services"
+        }
+      ],
+      "votes": {
+        "claude": "Communication Services",
+        "qwen": "Information Technology",
+        "laya": "Communication Services"
+      },
+      "agreement": "2 of 3 models agree"
+    }
+  },
+  "588a1640-bcac-4dc1-b9da-435802de0b81": {
+    "title": "Malware 2017-01-26 (.js in .zip) - Cerber",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "5721c2e4-05ec-4af3-9264-411b950d210f": {
+    "title": "Malspam (2016-04-28) - Locky (#2)",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "57447e7c-91fc-48e4-80b0-67a0950d210f": {
+    "title": "OSINT - Looking Into a Cyber-Attack Facilitator in the Netherlands by Trend Micro",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "56056045-6158-4b49-8a23-cfaf950d210b": {
+    "title": "OSINT An Update on Nuclear (Reverse) Engineering by Zscaler",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Energy"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Energy",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "2 of 3 models agree"
+    }
+  },
+  "62167543-c4e0-4f39-a23e-c09f0abe1822": {
+    "title": "[NCSC-UK] Cyclops blink",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Not sector-specific"
+        }
+      ],
+      "votes": {
+        "claude": "Not sector-specific",
+        "qwen": "Not sector-specific",
+        "laya": "Not sector-specific"
+      },
+      "agreement": "3 of 3 models agree"
+    }
+  },
+  "e3b6b6a1-fe4a-4475-948b-fe763b7254a4": {
+    "title": "Spyware Telegram mod distributed via Google Play - Evil Telegram doppelganger attacks Chinese users",
+    "claude": {
+      "sectors": [
+        {
+          "sector": "Communication Services"
+        }
+      ]
+    },
+    "qwen": {
+      "sectors": [
+        {
+          "sector": "Consumer Discretionary"
+        }
+      ]
+    },
+    "laya": {
+      "sectors": [
+        {
+          "sector": "Energy"
+        }
+      ]
+    },
+    "vote": {
+      "sectors": [
+        {
+          "sector": "Communication Services"
+        }
+      ],
+      "votes": {
+        "claude": "Communication Services",
+        "qwen": "Consumer Discretionary",
+        "laya": "Energy"
+      },
+      "agreement": "1 of 3 models agree - check by hand"
+    }
   }
 }

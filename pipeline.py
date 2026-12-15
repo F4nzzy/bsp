@@ -30,16 +30,35 @@ def shrink(event):
     return f"Title: {e['info']}\nTags: {tags}\nDescription: {' '.join(texts)}"[:3000]
 
 
+def slim(event):  # only what shrink() and the profile check use, so big feed events stay small
+    e = event["Event"]
+    return {"Event": {"uuid": e.get("uuid"), "info": e["info"], "date": e.get("date", ""), "Tag": e.get("Tag", []),
+                      "Attribute": [a for a in e.get("Attribute", []) if a.get("type") in ("comment", "text")]}}
+
+
+def feed_ids(url, newest=0):  # MISP feed URL -> its event ids, newest first (only the newest N if newest is set)
+    url = url.rstrip("/") + "/"
+    try:
+        manifest = requests.get(url + "manifest.json", timeout=60).json()  # {event uuid: {info, date, ...}}
+    except (requests.RequestException, ValueError) as e:
+        raise RuntimeError(f"Could not read a MISP feed at {url} ({e}). A MISP feed URL has a manifest.json in it.")
+    return sorted(manifest, key=lambda u: str(manifest[u].get("date", "")), reverse=True)[:newest or None]
+
+
+def feed_event(url, uuid):  # one event from a MISP feed, slimmed
+    return slim(requests.get(f"{url.rstrip('/')}/{uuid}.json", timeout=60).json())
+
+
 class SetupError(RuntimeError):
     """A model is not installed or set up; retrying will not help."""
 
 
-def classify(text, options={"temperature": 0}):
+def classify(text, options={"temperature": 0}, system=None):  # Qwen on Ollama; system = another prompt (the agents)
     model = CONFIG["qwen"]["model"]
     try:
         r = requests.post(CONFIG["qwen"]["url"], json={
             "model": model,
-            "messages": [{"role": "system", "content": PROMPT}, {"role": "user", "content": text}],
+            "messages": [{"role": "system", "content": system or PROMPT}, {"role": "user", "content": text}],
             "format": "json",
             "options": options,
             "stream": False,
@@ -49,7 +68,7 @@ def classify(text, options={"temperature": 0}):
     if "error" in r and "not found" in r["error"]:
         raise SetupError(f"Ollama does not have the model {model}. Run: ollama pull {model}")
     if "error" in r and "repeat_penalty" not in options:  # Qwen sometimes gets stuck repeating itself
-        return classify(text, {"temperature": 0, "repeat_penalty": 1.2})
+        return classify(text, {"temperature": 0, "repeat_penalty": 1.2}, system)
     if "error" in r:
         raise RuntimeError(r["error"])
     return json.loads(r["message"]["content"])

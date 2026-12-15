@@ -40,17 +40,27 @@ def laya_choice(text):
     return {"sectors": [{"sector": a["choice"], "confidence": round(a["probabilities"][a["choice"]], 3)}]}
 
 
+def parse_json(reply):  # a model's answer -> JSON; if the JSON is broken (e.g. a quote inside "evidence"), still take the sector
+    try:
+        return json.loads(re.search(r"\{.*\}", reply or "", re.S).group())
+    except (AttributeError, ValueError):
+        if sector := re.search(r'"sector"\s*:\s*"([^"]+)"', reply or ""):
+            return {"sectors": [{"sector": sector.group(1)}], "note": "answer was not valid JSON; only the sector was read"}
+        raise ValueError(f"The model did not answer in JSON: {(reply or '')[:150]!r}")
+
+
 CLAUDE = max(Path.home().glob(".vscode/extensions/anthropic.claude-code-*/resources/native-binary/claude.exe"),
              key=lambda p: p.stat().st_mtime, default="claude")
 
 
-def claude(text):  # with an API key: the Anthropic API, without one: the Claude Code CLI (subscription)
+def claude(text, system=None):  # with an API key: the Anthropic API, without one: the Claude Code CLI (subscription)
+    system = system or pipeline.PROMPT
     key = CONFIG["claude"].get("api_key") or os.environ.get("ANTHROPIC_API_KEY")
     if key:
         import anthropic
         try:
             r = anthropic.Anthropic(api_key=key).beta.messages.create(
-                model=CONFIG["claude"]["model"], max_tokens=16000, system=pipeline.PROMPT,
+                model=CONFIG["claude"]["model"], max_tokens=16000, system=system,
                 messages=[{"role": "user", "content": text}],
                 betas=["server-side-fallback-2026-07-01"], fallbacks="default")  # if Claude refuses (cyber text), another model answers
         except anthropic.AuthenticationError:
@@ -60,7 +70,7 @@ def claude(text):  # with an API key: the Anthropic API, without one: the Claude
         reply = next(b.text for b in r.content if b.type == "text")
     else:
         try:
-            r = subprocess.run([str(CLAUDE), "-p", "--system-prompt", pipeline.PROMPT, "--tools", "", "--model", CONFIG["claude"]["model"],
+            r = subprocess.run([str(CLAUDE), "-p", "--system-prompt", system, "--tools", "", "--model", CONFIG["claude"]["model"],
                                 "--no-session-persistence", "--output-format", "json"], input=text, capture_output=True, encoding="utf-8", timeout=300)
         except FileNotFoundError:
             raise SetupError("Claude Code is not installed. Install it and log in with a paid Claude plan, "
@@ -70,10 +80,10 @@ def claude(text):  # with an API key: the Anthropic API, without one: the Claude
             raise SetupError(f"Claude Code failed ({out.get('result') or r.stderr.strip()}). "
                              "Log in by running: claude, or put a Claude API key in config.cfg")
         reply = out["result"]
-    return json.loads(re.search(r"\{.*\}", reply, re.S).group())
+    return parse_json(reply)
 
 
-def chatgpt(text):  # OpenAI API; needs an API key (config or OPENAI_API_KEY)
+def chatgpt(text, system=None):  # OpenAI API; needs an API key (config or OPENAI_API_KEY)
     import openai
     key = CONFIG["chatgpt"].get("api_key") or os.environ.get("OPENAI_API_KEY")
     if not key:
@@ -81,13 +91,43 @@ def chatgpt(text):  # OpenAI API; needs an API key (config or OPENAI_API_KEY)
     try:
         r = openai.OpenAI(api_key=key).chat.completions.create(
             model=CONFIG["chatgpt"]["model"], response_format={"type": "json_object"},
-            messages=[{"role": "system", "content": pipeline.PROMPT}, {"role": "user", "content": text}])
+            messages=[{"role": "system", "content": system or pipeline.PROMPT}, {"role": "user", "content": text}])
     except openai.AuthenticationError:
         raise SetupError("The OpenAI API key is not valid. Check api_key under [chatgpt] in config.cfg or OPENAI_API_KEY")
     return json.loads(r.choices[0].message.content)
 
 
-MODELS = {"qwen": pipeline.classify, "laya": laya, "laya_choice": laya_choice, "claude": claude, "chatgpt": chatgpt}
+@cache
+def pod():  # the vLLM server on the RunPod pod (OpenAI-compatible) and the model it serves
+    import openai
+    c = openai.OpenAI(api_key=CONFIG["runpod"].get("api_key") or "EMPTY", base_url=CONFIG["runpod"]["url"], timeout=600)
+    try:
+        return c, CONFIG["runpod"].get("model") or c.models.list().data[0].id
+    except openai.AuthenticationError:
+        raise SetupError("The pod's vLLM wants an API key. Set api_key under [runpod] in config.cfg to vLLM's --api-key")
+    except (openai.APIStatusError, openai.APIConnectionError) as e:
+        raise SetupError(f"Cannot reach vLLM on the pod at {CONFIG['runpod']['url']} ({e}). Check that the pod is running, "
+                         "that the port is exposed as an HTTP port, and that the pod's Logs show vLLM has finished loading")
+
+
+def runpod(text, system=None):  # the model on the RunPod GPU pod (or any OpenAI-compatible server, e.g. LM Studio)
+    c, model = pod()
+    r = c.chat.completions.create(model=model, temperature=0, max_tokens=4000,  # Qwen3 thinks first, then answers
+                                  messages=[{"role": "system", "content": system or pipeline.PROMPT}, {"role": "user", "content": text}])
+    return parse_json(r.choices[0].message.content)
+
+
+MODELS = {"qwen": pipeline.classify, "laya": laya, "laya_choice": laya_choice, "claude": claude, "chatgpt": chatgpt, "runpod": runpod}
+AGENT_MODELS = {"qwen": pipeline.classify, "claude": claude, "chatgpt": chatgpt, "runpod": runpod}  # chat models (laya cannot chat)
+
+
+def ask(system, text, model=""):  # the agents' question to a chat model (model under [agents] in config.cfg); answer = JSON
+    model = model or CONFIG["agents"].get("model", "qwen")
+    if model not in AGENT_MODELS:
+        raise SetupError(f"[agents] model = {model} in config.cfg is not a chat model. Supported: {', '.join(AGENT_MODELS)}")
+    return AGENT_MODELS[model](text, system=system)
+
+
 if not VOTERS:
     raise SystemExit(f"No models chosen in config.cfg. Set for example: models = laya, laya_choice (supported: {', '.join(MODELS)})")
 if unknown := [m for m in VOTERS if m not in MODELS]:
