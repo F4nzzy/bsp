@@ -1,0 +1,16 @@
+1. Progress since last meeting
+	• New agents for summarization, relevance and filling in profile. 
+	• Tested on runpod
+
+2. Discussion
+	• start the report, make sure its not just a description but make it like a research report. Not only implementation
+    
+3. What to do for next meeting
+	• when you have event, click on it and open the full event description
+	• try different runpod models
+	• start report
+	• update the github
+
+
+
+next meeting: Thursday 14th January 9:00am
