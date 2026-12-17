@@ -3,26 +3,6 @@
 Takes MISP threat-intelligence events (JSON), lets several AI models classify each event into one GICS sector, votes, and says
 which events are a threat to a company, using a saved company profile.
 
-## How it fits together
-
-```
- webpage (web.py)          Claude Code (.mcp.json)        demo.py / testing.py
-        |                          |                              |
-        +------------- MCP (Model Context Protocol) -------------+
-        |                                                        |
- MCP server "sector-classifier" (mcp_server.py)     MCP server "profile-agent" (profile_agent.py)
-   classify_event, classify_file                      search_french_company  (French register: SIREN, sector, size)
-   check_events  (threat check, optional AI step) --> search_company_web     (Wikidata + Wikipedia, any country)
-   list/get/save/delete_profile                       complete_profile       (fills a profile from both)
-        |                                             summarize_profile      (short summary, for small models)
-        |                                             is_related             (is this event related to the company?)
-        v                                                        |
- classifier models (classify.py): claude, qwen, laya,           v
-   chatgpt, runpod -> majority vote (vote.py)           chat model under [agents] (Qwen by default)
-        |
- results.json (saved votes)        profiles.db (company profiles, SQLite: profiles.py)
-```
-
 - **Agents**: the classifier models each judge an event's sector; the vote decides. The profile agent completes and
   summarizes company profiles and judges whether an event is related to a company.
 - **MCP**: every agent is reached through MCP tools, so the webpage, Claude Code and scripts all use the same interface.
